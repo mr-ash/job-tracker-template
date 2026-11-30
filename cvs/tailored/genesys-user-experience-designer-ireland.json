@@ -1,0 +1,35 @@
+{
+  "jobId": "genesys-user-experience-designer-ireland",
+  "title": "User Experience Designer",
+  "company": "Genesys",
+  "baseCv": "base-cv",
+  "source": "posting",
+  "sourceUrl": "https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Ireland/User-Experience-Designer_JR113206",
+  "keywords": ["independently execute designs", "user research insights", "design rationale", "product management and engineering", "UX discovery", "UX research methodologies", "user needs, business goals and technical requirements", "stakeholder management", "enterprise applications", "Figma"],
+  "profile": "UX/UI Designer with 2 years of industry experience independently designing enterprise web and mobile products, supported by an MSc in Design Innovation from Maynooth University. Experienced in turning user research insights from interviews, usability testing and thematic analysis into user flows, wireframes, prototypes and development-ready high-fidelity designs in Figma. Strong at balancing user needs, business requirements and technical feasibility, clearly communicating design rationale to stakeholders, and collaborating closely with product stakeholders and developers across the full UX process.",
+  "edits": [
+    {"from": "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+     "to": "Designed and shipped responsive web and mobile experiences for enterprise HRMS products including Task Management, Timesheet, Leave and Attendance, balancing user needs and business requirements in intuitive digital workflows."},
+    {"from": "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+     "to": "Owned the end-to-end UX process independently across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma."},
+    {"from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+     "to": "Conducted user interviews and usability testing with HR administrators, managers and employees, turning research insights into actionable UX improvements and interface decisions."},
+    {"from": "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+     "to": "Collaborated with product stakeholders and developers to refine requirements, communicate design rationale, validate technical feasibility and support implementation across desktop and mobile."}
+  ],
+  "reorder": [[
+    "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+    "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+    "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+    "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+    "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback.",
+    "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns."
+  ]],
+  "skills": [
+    {"label": "Tools", "items": ["Figma", "Adobe XD", "Adobe Photoshop", "Adobe Illustrator"]},
+    {"label": "Design", "items": ["User Research", "User Interviews", "Usability Testing", "User Flows", "User Journeys", "Wireframing", "Prototyping", "Interaction Design", "UI Design", "Information Architecture", "Responsive Design", "User-Centered Design"]},
+    {"label": "Research & Analysis", "items": ["Qualitative Research", "Research Synthesis", "Thematic Analysis", "Surveys", "Basic Data Analytics"]}
+  ],
+  "sectionOrder": ["Profile", "Work Experience", "Projects", "Technical Skills", "Education", "Leadership and Community"],
+  "honesty": "Rewrote the profile and reworded, reordered and re-sectioned base CV content only. No call-centre, conversational AI, FigJam or competitor-audit experience claimed. No new experience, tools, employers, dates or metrics."
+}

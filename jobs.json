@@ -325,5 +325,22 @@
     "contact": null,
     "tailoredCv": "cvs/tailored/canonical-ux-designer-design-systems-remote-ireland.pdf",
     "status": "new"
+  },
+  {
+    "id": "genesys-user-experience-designer-ireland",
+    "title": "User Experience Designer",
+    "company": "Genesys",
+    "location": "Ireland – hybrid / work from home (Galway office)",
+    "contractType": "Full-time",
+    "salary": null,
+    "postedDate": "2026-11-25",
+    "closingDate": null,
+    "url": "https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Ireland/User-Experience-Designer_JR113206",
+    "cv": "Base CV",
+    "note": "Slight stretch: asks for 2-4 years of UX design, so his 2 years sits at the bottom of the range. A mid-level (not senior) role on the Copilots & Knowledge team of an enterprise contact-centre SaaS platform, working with senior designers, PM and engineering. Good match: independently executing designs from research insights, explaining design rationale, Figma, a range of UX research methods, and enterprise B2B experience (his HRMS work). He lacks call-centre and conversational AI domain experience (preferred only), and FigJam is not on his CV. Office is in Galway, with hybrid and work-from-home options in Ireland. The posting says nothing about right to work.",
+    "addedDate": "2026-11-30",
+    "contact": null,
+    "tailoredCv": "cvs/tailored/genesys-user-experience-designer-ireland.pdf",
+    "status": "new"
   }
 ]
