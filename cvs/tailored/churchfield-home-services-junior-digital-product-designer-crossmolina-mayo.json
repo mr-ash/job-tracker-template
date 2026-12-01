@@ -1,0 +1,94 @@
+{
+  "jobId": "churchfield-home-services-junior-digital-product-designer-crossmolina-mayo",
+  "title": "Junior Digital Product Designer (UX/UI)",
+  "company": "Churchfield Home Services",
+  "baseCv": "base-cv",
+  "source": "posting",
+  "sourceUrl": "https://ie.indeed.com/viewjob?jk=1e0c6f38d58b3668",
+  "keywords": [
+    "customer journey",
+    "map current vs needed",
+    "where customers get stuck",
+    "prototypes",
+    "testing",
+    "feedback",
+    "software team",
+    "tested designs",
+    "how each interaction should work",
+    "accessibility",
+    "recent graduates",
+    "early-career designers"
+  ],
+  "profile": "Early-career UX/UI Designer with an MSc in Design Innovation from Maynooth University and 2 years of industry experience designing responsive web and mobile products. Experienced in mapping end-to-end customer journeys and service breakdowns through user research and customer interviews, finding where people get stuck, then turning those findings into user flows, wireframes and tested prototypes in Figma. Strong at handing development teams clear, development-ready designs, explaining how each interaction should work, and refining the experience from real user feedback and usability testing.",
+  "edits": [
+    {
+      "from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+      "to": "Conducted interviews and usability testing with HR administrators, managers and employees to find where they got stuck or repeated steps, turning findings into actionable UX improvements and interface decisions."
+    },
+    {
+      "from": "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+      "to": "Worked closely with product stakeholders and developers to refine requirements, explain how each interaction should work and support implementation across desktop and mobile experiences."
+    },
+    {
+      "from": "Conducted six stakeholder interviews and thematic analysis to identify service breakdowns contributing to blood-donor drop-off, translating research insights into an end-to-end digital service concept.",
+      "to": "Conducted six stakeholder interviews and thematic analysis to map the end-to-end donor journey and the service breakdowns where first-time donors lose confidence, turning insights into a digital service concept."
+    },
+    {
+      "from": "Designed, built and tested ``The Callback,'' a working web application, iterating the experience based on real-world coordinator feedback and usability findings.",
+      "to": "Designed, built and tested ``The Callback,'' a working web application, refining the experience from real-world coordinator feedback and usability findings."
+    }
+  ],
+  "reorder": [
+    [
+      "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+      "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+      "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+      "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+      "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback.",
+      "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns."
+    ],
+    [
+      "Conducted six stakeholder interviews and thematic analysis to identify service breakdowns contributing to blood-donor drop-off, translating research insights into an end-to-end digital service concept.",
+      "Designed, built and tested ``The Callback,'' a working web application, iterating the experience based on real-world coordinator feedback and usability findings.",
+      "A service tackling blood-donor drop-off in student-run donation drives - why first-time donors never return, and how to bring them back."
+    ]
+  ],
+  "skills": [
+    {
+      "label": "Design",
+      "items": [
+        "User Research",
+        "User Interviews",
+        "User Journeys",
+        "User Flows",
+        "Prototyping",
+        "Usability Testing",
+        "Wireframing",
+        "Interaction Design",
+        "UI Design",
+        "Responsive Design",
+        "User-Centered Design",
+        "Information Architecture"
+      ]
+    },
+    {
+      "label": "Research & Analysis",
+      "items": [
+        "Qualitative Research",
+        "Research Synthesis",
+        "Thematic Analysis",
+        "Surveys",
+        "Basic Data Analytics"
+      ]
+    }
+  ],
+  "sectionOrder": [
+    "Profile",
+    "Technical Skills",
+    "Work Experience",
+    "Projects",
+    "Education",
+    "Leadership and Community"
+  ],
+  "honesty": "Rewrote the profile and reworded/reordered base CV content only. The posting's essential hands-on AI proficiency is not in the base CV, so it was not added. No new experience, tools, employers, dates or metrics."
+}
