@@ -1,0 +1,115 @@
+{
+  "jobId": "bizimply-product-designer-dublin",
+  "title": "Product Designer",
+  "company": "Bizimply",
+  "baseCv": "base-cv",
+  "source": "posting",
+  "sourceUrl": "https://bizimply.pinpointhq.com/postings/3d794b9a-d04d-4161-9a94-85fb28be2d21",
+  "keywords": [
+    "user research",
+    "interviews",
+    "usability testing",
+    "problem-first",
+    "complex data-heavy screens",
+    "timesheets",
+    "schedules",
+    "HR records",
+    "dashboards",
+    "flows, states and edge cases",
+    "design system",
+    "Figma",
+    "working closely with engineers",
+    "clear insights",
+    "workforce management",
+    "HR tech"
+  ],
+  "profile": "UX/UI Designer with 2 years of industry experience designing and shipping HRMS products, including Timesheet, Leave and Attendance, Task Management and dashboards, across web and mobile, supported by an MSc in Design Innovation from Maynooth University. Experienced in understanding the problem first through user interviews and usability testing with HR administrators, managers and employees, then turning insights into user flows, wireframes, prototypes and polished, development-ready UI in Figma. Strong at working within reusable components and existing patterns to keep complex, information-dense workflows consistent, and at collaborating closely with product stakeholders and developers from requirements to implementation.",
+  "edits": [
+    {
+      "from": "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+      "to": "Designed and shipped responsive web and mobile experiences for core HRMS products including Timesheet, Leave and Attendance and Task Management, translating complex user and business requirements into clear, information-dense workflows."
+    },
+    {
+      "from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+      "to": "Conducted user interviews and usability testing with HR administrators, managers and employees to understand the real problem before designing, sharing findings as clear insights that shaped UX improvements and interface decisions."
+    },
+    {
+      "from": "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+      "to": "Owned the end-to-end UX process across assigned modules, from user flows and wireframes to interactive prototypes and complete, development-ready high-fidelity UI in Figma that developers could build from."
+    },
+    {
+      "from": "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+      "to": "Worked within existing design patterns and reusable components to keep new features consistent across the HRMS platform, while identifying opportunities to improve workflows and interaction patterns."
+    },
+    {
+      "from": "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+      "to": "Worked closely with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences."
+    }
+  ],
+  "reorder": [
+    [
+      "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+      "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+      "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+      "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback.",
+      "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+      "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences."
+    ]
+  ],
+  "skills": [
+    {
+      "label": "Tools",
+      "items": [
+        "Figma",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Adobe XD"
+      ]
+    },
+    {
+      "label": "Design",
+      "items": [
+        "User Research",
+        "User Interviews",
+        "Usability Testing",
+        "UI Design",
+        "User Flows",
+        "Wireframing",
+        "Prototyping",
+        "Interaction Design",
+        "Information Architecture",
+        "Responsive Design",
+        "User-Centered Design"
+      ]
+    },
+    {
+      "label": "Design Systems",
+      "items": [
+        "Components",
+        "Reusable Patterns",
+        "Variants",
+        "Auto Layout",
+        "Responsive Components"
+      ]
+    },
+    {
+      "label": "Research & Analysis",
+      "items": [
+        "Qualitative Research",
+        "Research Synthesis",
+        "Thematic Analysis",
+        "Basic Data Analytics",
+        "Surveys"
+      ]
+    }
+  ],
+  "sectionOrder": [
+    "Profile",
+    "Work Experience",
+    "Technical Skills",
+    "Projects",
+    "Education",
+    "Leadership and Community"
+  ],
+  "honesty": "Rewrote the profile and reworded, reordered and re-sectioned base CV content only. No B2B SaaS label, AI-tool use, success metrics, front-end coding or years beyond the base CV claimed. No new experience, tools, employers, dates or metrics."
+}

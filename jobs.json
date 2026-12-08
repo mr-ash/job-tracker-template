@@ -359,5 +359,22 @@
     "contact": null,
     "tailoredCv": "cvs/tailored/churchfield-home-services-junior-digital-product-designer-crossmolina-mayo.pdf",
     "status": "new"
+  },
+  {
+    "id": "bizimply-product-designer-dublin",
+    "title": "Product Designer",
+    "company": "Bizimply",
+    "location": "Dublin (hybrid, 2 days/week in office)",
+    "contractType": "Full-time, permanent",
+    "salary": null,
+    "postedDate": "2026-12-07",
+    "closingDate": null,
+    "url": "https://bizimply.pinpointhq.com/postings/3d794b9a-d04d-4161-9a94-85fb28be2d21",
+    "cv": "Base CV",
+    "note": "Stretch: asks 3-5 years of product design (ideally B2B SaaS), but says it is 'hiring for potential as well as experience' with PM guidance and an established design system. Strong domain match: Dublin workforce-management / HR-tech SaaS (scheduling, timesheets, HR records), close to his Mewurk HRMS Timesheet/Leave work; wants interviews, usability testing and data-heavy screens. Wants demonstrated AI-tool use (e.g. Claude) in the design process, which isn't on his CV; mention it in the application if he has examples. Portfolio with 2-3 case studies required. No right-to-work requirement stated.",
+    "addedDate": "2026-12-08",
+    "contact": null,
+    "tailoredCv": "cvs/tailored/bizimply-product-designer-dublin.pdf",
+    "status": "new"
   }
 ]
