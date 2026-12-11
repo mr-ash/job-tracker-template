@@ -1,0 +1,36 @@
+{
+  "jobId": "fruition-ux-designer-contract-dublin",
+  "title": "User Experience Designer (6-month contract)",
+  "company": "Fruition Group (recruiter)",
+  "baseCv": "base-cv",
+  "source": "posting",
+  "sourceUrl": "https://www.irishjobs.ie/job/user-experience-designer/fruition-resources-group-limited-job108455057",
+  "keywords": ["end-to-end UX", "research", "discovery", "ideation", "user journeys", "flows", "information architecture", "wireframes", "high-fidelity prototypes", "usability testing", "iterating based on insights", "cross-functional teams", "present design concepts", "design systems", "user-centred design"],
+  "profile": "UX Designer with 2 years of industry experience delivering end-to-end UX for customer-facing web and mobile products, supported by an MSc in Design Innovation from Maynooth University. Experienced in research and discovery, user journeys, user flows, information architecture, wireframes, high-fidelity prototypes and usability testing in Figma, iterating designs based on research insights. Strong at presenting design decisions to stakeholders, working within reusable component patterns and collaborating with cross-functional product and development teams.",
+  "edits": [
+    {"from": "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+     "to": "Owned end-to-end UX delivery across assigned modules, from research and discovery to user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma."},
+    {"from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+     "to": "Conducted user interviews and usability testing with HR administrators, managers and employees, analysing findings and iterating designs into actionable UX improvements."},
+    {"from": "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+     "to": "Worked within existing design patterns and reusable components to keep consistency across the HRMS platform while improving workflows and interaction patterns."},
+    {"from": "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+     "to": "Collaborated with cross-functional product stakeholders and developers to refine requirements, present design decisions, validate feasibility and support implementation."}
+  ],
+  "reorder": [[
+    "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+    "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+    "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+    "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+    "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+    "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback."
+  ]],
+  "skills": [
+    {"label": "Tools", "items": ["Figma", "Adobe XD", "Adobe Photoshop", "Adobe Illustrator"]},
+    {"label": "Design", "items": ["User Research", "User Journeys", "User Flows", "Information Architecture", "Wireframing", "Prototyping", "Usability Testing", "Interaction Design", "User Interviews", "User-Centered Design", "UI Design", "Responsive Design"]},
+    {"label": "Design Systems", "items": ["Components", "Reusable Patterns", "Variants", "Auto Layout", "Responsive Components"]},
+    {"label": "Research & Analysis", "items": ["Qualitative Research", "Research Synthesis", "Thematic Analysis", "Surveys"]}
+  ],
+  "sectionOrder": ["Profile", "Work Experience", "Technical Skills", "Projects", "Education", "Leadership and Community"],
+  "honesty": "Rewrote the profile and reworded, reordered and re-sectioned base CV content only. No insurance, Agile, Sketch or contract-specific experience claimed. No new experience, tools, employers, dates or metrics."
+}

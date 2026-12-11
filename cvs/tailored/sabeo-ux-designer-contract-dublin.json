@@ -1,0 +1,35 @@
+{
+  "jobId": "sabeo-ux-designer-contract-dublin",
+  "title": "UX Designer (6-month contract)",
+  "company": "Sabeo (recruiter)",
+  "baseCv": "base-cv",
+  "source": "posting",
+  "sourceUrl": "https://www.irishjobs.ie/job/ux-designer/sabeo-holdings-ltd-job108453832",
+  "keywords": ["end-to-end UX design", "discovery", "user research", "interaction design", "prototyping", "usability testing", "user journeys", "user flows", "wireframes", "user-centred design", "Figma", "translate user insights and business requirements", "communicate design decisions"],
+  "profile": "UX Designer with 2 years of industry experience delivering end-to-end UX design for responsive web and mobile products, supported by an MSc in Design Innovation from Maynooth University. Experienced across discovery and user research, user journeys, user flows, wireframes, interaction design, interactive prototypes and usability testing in Figma. Strong at translating user insights and business requirements into intuitive, user-centred experiences, communicating design decisions clearly and collaborating closely with product stakeholders and developers.",
+  "edits": [
+    {"from": "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+     "to": "Delivered end-to-end UX design across assigned modules, from discovery and research to user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma."},
+    {"from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+     "to": "Conducted user interviews and usability testing with HR administrators, managers and employees to understand user needs and pain points, iterating designs into actionable UX improvements."},
+    {"from": "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+     "to": "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user insights and business requirements into intuitive workflows."},
+    {"from": "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+     "to": "Collaborated with product stakeholders and developers to refine requirements, communicate design decisions, validate feasibility and support implementation across desktop and mobile."}
+  ],
+  "reorder": [[
+    "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+    "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+    "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+    "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+    "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+    "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback."
+  ]],
+  "skills": [
+    {"label": "Tools", "items": ["Figma", "Adobe XD", "Adobe Photoshop", "Adobe Illustrator"]},
+    {"label": "Design", "items": ["User Research", "User Interviews", "Usability Testing", "User Journeys", "User Flows", "Wireframing", "Interaction Design", "Prototyping", "User-Centered Design", "Information Architecture", "UI Design", "Responsive Design"]},
+    {"label": "Research & Analysis", "items": ["Qualitative Research", "Research Synthesis", "Thematic Analysis", "Surveys"]}
+  ],
+  "sectionOrder": ["Profile", "Work Experience", "Technical Skills", "Projects", "Education", "Leadership and Community"],
+  "honesty": "Rewrote the profile and reworded, reordered and re-sectioned base CV content only. No accessibility, Agile or contract-specific experience claimed. No new experience, tools, employers, dates or metrics."
+}

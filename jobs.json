@@ -376,5 +376,39 @@
     "contact": null,
     "tailoredCv": "cvs/tailored/bizimply-product-designer-dublin.pdf",
     "status": "new"
+  },
+  {
+    "id": "sabeo-ux-designer-contract-dublin",
+    "title": "UX Designer (6-month contract)",
+    "company": "Sabeo (recruiter)",
+    "location": "Dublin City Centre (hybrid)",
+    "contractType": "Temporary contract, 6 months, daily rate",
+    "salary": null,
+    "postedDate": "2026-12-10",
+    "closingDate": null,
+    "url": "https://www.irishjobs.ie/job/ux-designer/sabeo-holdings-ltd-job108453832",
+    "cv": "Base CV",
+    "note": "Stretch: asks a minimum of 3 years in UX design (he has about 2). Otherwise a very close match: end-to-end UX from discovery and research through user journeys, flows, wireframes, prototyping and usability testing in Figma, working with PMs and developers. Agency post for an unnamed client; 6-month day-rate contract, start ASAP. Mentions accessibility and Agile, which aren't on his CV. Portfolio required. No right-to-work requirement stated, but day-rate contracts often expect existing permission to work, so check with the recruiter given his Stamp 1G is pending.",
+    "addedDate": "2026-12-11",
+    "contact": null,
+    "tailoredCv": "cvs/tailored/sabeo-ux-designer-contract-dublin.pdf",
+    "status": "new"
+  },
+  {
+    "id": "fruition-ux-designer-contract-dublin",
+    "title": "User Experience Designer (6-month contract)",
+    "company": "Fruition Group (recruiter)",
+    "location": "Dublin (on-site)",
+    "contractType": "Temporary contract, 6 months, day rate (extension possible)",
+    "salary": null,
+    "postedDate": "2026-12-10",
+    "closingDate": null,
+    "url": "https://www.irishjobs.ie/job/user-experience-designer/fruition-resources-group-limited-job108455057",
+    "cv": "Base CV",
+    "note": "Stretch: asks 3+ years in UX design and calls for an 'experienced' designer. Client is a global insurance company (customer-facing digital products). Skills match well: research and discovery, user journeys, flows, information architecture, wireframes, high-fidelity prototypes, usability testing, design systems, presenting design decisions, Figma or Adobe XD. Agile team experience is asked for and isn't on his CV. Apply with CV and portfolio link. No right-to-work requirement stated, but check with the recruiter given his Stamp 1G is pending.",
+    "addedDate": "2026-12-11",
+    "contact": null,
+    "tailoredCv": "cvs/tailored/fruition-ux-designer-contract-dublin.pdf",
+    "status": "new"
   }
 ]
