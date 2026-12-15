@@ -1,0 +1,68 @@
+{
+  "jobId": "e-frontiers-digital-designer-content-operations-dublin",
+  "title": "Digital Designer & Content Operations Specialist",
+  "company": "E-Frontiers (recruiter)",
+  "baseCv": "base-cv",
+  "source": "mirror",
+  "sourceUrl": "https://www.jobleads.com/ie/job/digital-designer-content-operations-specialist--dublin--e9e35f3a7a9b2f0d013ef5a7fd50722b7",
+  "keywords": [
+    "user-centred design",
+    "user journeys",
+    "flows",
+    "page layouts",
+    "visual assets",
+    "design system",
+    "accessibility and usability",
+    "simplifying complex information",
+    "service designers, developers and product managers",
+    "stakeholder engagement",
+    "Figma",
+    "live digital products"
+  ],
+  "profile": "UX/UI Designer with 2 years of industry experience creating user-centred journeys, user flows, page layouts and high-fidelity interfaces for responsive web and mobile products, supported by an MSc in Design Innovation from Maynooth University applying service design methods to real-world briefs. Strong at simplifying complex information and workflows into clear, usable experiences, working within reusable components and existing patterns to keep products consistent, and validating designs through user interviews and usability testing. Experienced in collaborating closely with developers and product stakeholders through to implementation, and in producing visual assets and graphics alongside digital product work in Figma.",
+  "edits": [
+    {
+      "from": "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+      "to": "Owned the end-to-end UX process across assigned modules, creating user journeys, user flows, page layouts, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma."
+    },
+    {
+      "from": "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+      "to": "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, simplifying complex user and business requirements into clear, usable digital workflows."
+    },
+    {
+      "from": "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+      "to": "Worked within existing product patterns and reusable design system components to keep the HRMS platform consistent, while identifying opportunities to improve workflows and interaction patterns."
+    },
+    {
+      "from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+      "to": "Conducted interviews and usability testing with HR administrators, managers and employees, turning findings into clearer, more usable interfaces and actionable UX improvements."
+    },
+    {
+      "from": "Produced marketing posters and graphics that supported the company's branding and campaign outreach.",
+      "to": "Produced marketing posters, graphics and visual assets that supported the company's branding and campaign outreach."
+    }
+  ],
+  "reorder": [
+    [
+      "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+      "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+      "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+      "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+      "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+      "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback."
+    ],
+    [
+      "Delivered the full UX process for an education-sector CRM aimed at schools - research, user flows, wireframes, and high-fidelity prototypes.",
+      "Produced marketing posters and graphics that supported the company's branding and campaign outreach.",
+      "Conducted user research for a news application and packaged the findings into a documented case study that guided design decisions."
+    ]
+  ],
+  "skills": [
+    {"label": "Tools", "items": ["Figma", "Adobe Illustrator", "Adobe Photoshop", "Adobe XD"]},
+    {"label": "Design", "items": ["User Journeys", "User Flows", "UI Design", "Information Architecture", "Responsive Design", "Wireframing", "Prototyping", "Usability Testing", "User-Centered Design", "User Research", "User Interviews", "Interaction Design"]},
+    {"label": "Design Systems", "items": ["Components", "Reusable Patterns", "Variants", "Auto Layout", "Responsive Components"]},
+    {"label": "Research & Analysis", "items": ["Qualitative Research", "Research Synthesis", "Thematic Analysis", "Surveys", "Basic Data Analytics"]}
+  ],
+  "sectionOrder": ["Profile", "Technical Skills", "Work Experience", "Projects", "Education", "Leadership and Community"],
+  "honesty": "Rewrote the profile and reworded, reordered and re-sectioned base CV content only. No CMS, Wagtail, HTML/CSS, video, plain-English content editing, accessibility standards, public-sector or Agile experience claimed. No new experience, tools, employers, dates or metrics."
+}
