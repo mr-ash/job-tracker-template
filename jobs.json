@@ -427,5 +427,22 @@
     "contact": null,
     "tailoredCv": "cvs/tailored/e-frontiers-digital-designer-content-operations-dublin.pdf",
     "status": "new"
+  },
+  {
+    "id": "jobgether-product-designer-ux-ui-remote-ireland",
+    "title": "Product Designer (UX/UI)",
+    "company": "Jobgether (recruiter)",
+    "location": "Remote – Ireland",
+    "contractType": "Full-time",
+    "salary": "USD 1,400–2,000 per month",
+    "postedDate": "2026-12-15",
+    "closingDate": null,
+    "url": "https://jobs.lever.co/jobgether/d22b6285-f021-4752-a4c9-09f983f3102e",
+    "cv": "Base CV",
+    "note": "Core fit: asks for at least 2 years in product/UX/UI design on internal tools – CRM systems, hiring software, workflow apps and dashboards – which maps directly to his HRMS modules, Partner Portal dashboards and the Tatos education CRM. User flows, wireframes, Figma prototypes, components and developer handoff all match. Gaps: prefers AI-enabled design tools and micro-interaction/animation familiarity. Listed by Jobgether for an unnamed partner; fully remote, candidate must be based in Ireland (he is). Pay is low (USD 1,400–2,000/month). Right to work not mentioned in the posting.",
+    "addedDate": "2026-12-16",
+    "contact": null,
+    "tailoredCv": "cvs/tailored/jobgether-product-designer-ux-ui-remote-ireland.pdf",
+    "status": "new"
   }
 ]

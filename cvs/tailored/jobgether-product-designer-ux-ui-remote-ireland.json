@@ -1,0 +1,47 @@
+{
+  "jobId": "jobgether-product-designer-ux-ui-remote-ireland",
+  "title": "Product Designer (UX/UI)",
+  "company": "Jobgether (recruiter)",
+  "baseCv": "base-cv",
+  "source": "posting",
+  "sourceUrl": "https://jobs.lever.co/jobgether/d22b6285-f021-4752-a4c9-09f983f3102e",
+  "keywords": ["internal platforms", "CRM systems", "hiring software", "workflow applications", "dashboards", "simplifying complex workflows", "user flows", "wireframes", "interactive prototypes", "high-fidelity interfaces", "developer-ready documentation", "reusable UI components", "design systems", "usability", "information architecture", "responsive design", "stakeholder feedback"],
+  "profile": "UX/UI Designer with 2 years of industry experience designing responsive web and mobile products for internal business platforms, including HRMS workflow modules, a partner portal with dashboards and an education-sector CRM, supported by an MSc in Design Innovation from Maynooth University. Experienced in turning business requirements and user feedback into user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma. Strong at simplifying complex workflows, working within reusable components and design patterns for consistency, and collaborating with developers and stakeholders to explain design decisions and ship intuitive digital experiences.",
+  "edits": [
+    {"from": "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+     "to": "Designed and shipped responsive web and mobile experiences for core HRMS workflow products including Task Management, Timesheet, Leave and Attendance, translating business requirements and user feedback into intuitive digital workflows."},
+    {"from": "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+     "to": "Owned the end-to-end UX/UI process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma."},
+    {"from": "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback.",
+     "to": "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for managing leads, partners and customers, and iterating designs based on stakeholder feedback."},
+    {"from": "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+     "to": "Worked within existing product patterns and reusable components to keep the HRMS platform consistent, while simplifying workflows and improving interaction patterns to reduce friction for users."},
+    {"from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+     "to": "Conducted interviews and usability testing with HR administrators, managers and employees to identify usability problems, synthesizing findings into actionable UX improvements and interface decisions."},
+    {"from": "Delivered the full UX process for an education-sector CRM aimed at schools - research, user flows, wireframes, and high-fidelity prototypes.",
+     "to": "Delivered the full UX process for an education-sector CRM aimed at schools, from research and user flows to wireframes and high-fidelity prototypes."}
+  ],
+  "reorder": [
+    [
+      "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+      "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback.",
+      "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+      "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+      "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+      "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions."
+    ],
+    [
+      "Designed, built and tested ``The Callback,'' a working web application, iterating the experience based on real-world coordinator feedback and usability findings.",
+      "A service tackling blood-donor drop-off in student-run donation drives - why first-time donors never return, and how to bring them back.",
+      "Conducted six stakeholder interviews and thematic analysis to identify service breakdowns contributing to blood-donor drop-off, translating research insights into an end-to-end digital service concept."
+    ]
+  ],
+  "skills": [
+    {"label": "Tools", "items": ["Figma", "Adobe XD", "Adobe Photoshop", "Adobe Illustrator"]},
+    {"label": "Design", "items": ["UI Design", "User Flows", "Wireframing", "Prototyping", "Interaction Design", "Information Architecture", "Responsive Design", "Usability Testing", "User Research", "User Journeys", "User-Centered Design", "User Interviews"]},
+    {"label": "Design Systems", "items": ["Components", "Reusable Patterns", "Variants", "Auto Layout", "Responsive Components"]},
+    {"label": "Research & Analysis", "items": ["Research Synthesis", "Qualitative Research", "Surveys", "Thematic Analysis"]}
+  ],
+  "sectionOrder": ["Profile", "Technical Skills", "Work Experience", "Projects", "Education", "Leadership and Community"],
+  "honesty": "Rewrote the profile and reworded, reordered and re-sectioned base CV content only (HRMS modules, Partner Portal dashboards and the Tatos education CRM are all in the base CV). No AI tools, micro-animation, accessibility or front-end coding experience claimed. No new experience, tools, employers, dates or metrics."
+}
