@@ -444,5 +444,22 @@
     "contact": null,
     "tailoredCv": "cvs/tailored/jobgether-product-designer-ux-ui-remote-ireland.pdf",
     "status": "new"
+  },
+  {
+    "id": "swoop-associate-product-manager-dublin",
+    "title": "Associate Product Manager",
+    "company": "Swoop Funding",
+    "location": "Dublin (on-site)",
+    "contractType": "Full-time",
+    "salary": "€50k–€60k",
+    "postedDate": "2026-12-16",
+    "closingDate": null,
+    "url": "https://ie.indeed.com/viewjob?jk=5cf24bb702169621",
+    "cv": "Base CV",
+    "note": "Stretch (PM role; his background is design). B2B fintech SaaS for SMEs. Asks 2+ years organising projects or coordinating across teams, explicitly not necessarily in product; values turning loose problems into clear requirements, working with engineers and testing builds against user needs, which maps to his Mewurk module ownership. In-person Dublin. Heavy emphasis on finding AI automation opportunities. No right-to-work statement in the posting.",
+    "addedDate": "2026-12-17",
+    "contact": null,
+    "tailoredCv": "cvs/tailored/swoop-associate-product-manager-dublin.pdf",
+    "status": "new"
   }
 ]

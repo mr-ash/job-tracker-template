@@ -1,0 +1,43 @@
+{
+  "jobId": "swoop-associate-product-manager-dublin",
+  "title": "Associate Product Manager",
+  "company": "Swoop Funding",
+  "baseCv": "base-cv",
+  "source": "posting",
+  "sourceUrl": "https://ie.indeed.com/viewjob?jk=5cf24bb702169621",
+  "keywords": ["own initiatives end to end", "problem definition", "clear requirements", "stakeholders", "engineers", "edge cases", "test against requirements and user needs", "data to inform decisions", "clear communicator", "organised", "detail-oriented"],
+  "profile": "UX/UI Designer with 2 years of industry experience owning HRMS product modules end to end, from problem definition and user research to clear, development-ready requirements, supported by an MSc in Design Innovation from Maynooth University and a Bachelor of Technology in Computer Science and Engineering. Experienced in turning loosely defined problems into structured user flows and requirements, working closely with developers and product stakeholders, and testing what is built against user needs through usability testing. An organised, detail-oriented and clear communicator who adapts the message for technical and non-technical audiences.",
+  "edits": [
+    {"from": "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+     "to": "Owned assigned modules end to end, from problem definition and user flows to wireframes, interactive prototypes and development-ready specifications in Figma."},
+    {"from": "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+     "to": "Worked closely with product stakeholders and developers to turn loosely defined needs into clear requirements, question feasibility, cover edge cases and support implementation across desktop and mobile."},
+    {"from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+     "to": "Spoke with HR administrators, managers and employees through interviews and usability testing, checking what was built against user needs and turning findings into actionable product improvements."},
+    {"from": "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+     "to": "Designed and shipped web and mobile features for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into simpler workflows with fewer manual steps."},
+    {"from": "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns.",
+     "to": "Kept the HRMS platform consistent by working within existing product patterns and reusable components, while spotting inconsistencies and opportunities to improve workflows."},
+    {"from": "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback.",
+     "to": "Scoped and designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers and iterating based on stakeholder feedback."}
+  ],
+  "reorder": [
+    ["Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+     "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+     "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+     "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback.",
+     "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+     "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns."],
+    ["Conducted six stakeholder interviews and thematic analysis to identify service breakdowns contributing to blood-donor drop-off, translating research insights into an end-to-end digital service concept.",
+     "Designed, built and tested ``The Callback,'' a working web application, iterating the experience based on real-world coordinator feedback and usability findings.",
+     "A service tackling blood-donor drop-off in student-run donation drives - why first-time donors never return, and how to bring them back."]
+  ],
+  "skills": [
+    {"label": "Design", "items": ["User Research", "User Interviews", "User Flows", "User Journeys", "Usability Testing", "Information Architecture", "Prototyping", "Wireframing", "Interaction Design", "User-Centered Design"]},
+    {"label": "Research & Analysis", "items": ["Research Synthesis", "Basic Data Analytics", "Qualitative Research", "Surveys", "Thematic Analysis"]}
+  ],
+  "removeSkillsLines": ["Design Systems"],
+  "sectionOrder": ["Profile", "Work Experience", "Projects", "Education", "Technical Skills", "Leadership and Community"],
+  "pdfTitle": "Ashwin Girish CV - Swoop Associate Product Manager",
+  "honesty": "Rewrote the profile and reworded/reordered base CV content only. Requirements, stakeholder and testing wording describes the Mewurk module ownership, developer collaboration and usability testing already in the base CV; 'fewer manual steps' reflects his workflow-simplification work. No PM title, fintech, AI or project-management experience claimed; no new tools, employers, dates or metrics."
+}
