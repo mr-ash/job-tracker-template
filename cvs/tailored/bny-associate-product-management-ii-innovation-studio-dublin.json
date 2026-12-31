@@ -1,0 +1,51 @@
+{
+  "jobId": "bny-associate-product-management-ii-innovation-studio-dublin",
+  "title": "Associate, Product Management II (Innovation Analyst, Dublin Innovation Studio)",
+  "company": "BNY",
+  "baseCv": "base-cv",
+  "source": "posting",
+  "sourceUrl": "https://ie.indeed.com/viewjob?jk=9b3b9ed6af7e33a8",
+  "keywords": ["innovation", "client workshops", "discovery sessions", "research", "synthesising information", "insights summaries", "opportunity maps", "prototypes", "visual assets", "presentations", "cross-functional teams", "stakeholders", "Figma", "design"],
+  "profile": "Design innovation graduate with an MSc in Design Innovation from Maynooth University and 2 years of industry experience as a UX/UI Designer. Experienced in qualitative research, stakeholder interviews, thematic analysis and research synthesis, turning findings into clear insights, opportunities and end-to-end service concepts. Strong at communicating ideas through user journeys, user flows, visual assets and interactive prototypes in Figma, and iterating them with stakeholders, developers and real users. Built and tested a working web application during MSc research, refining it based on real-world coordinator feedback.",
+  "edits": [
+    {
+      "from": "Conducted six stakeholder interviews and thematic analysis to identify service breakdowns contributing to blood-donor drop-off, translating research insights into an end-to-end digital service concept.",
+      "to": "Conducted six stakeholder interviews and thematic analysis to identify service breakdowns behind blood-donor drop-off, synthesising research insights into opportunities and an end-to-end digital service concept."
+    },
+    {
+      "from": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+      "to": "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into clear insights and actionable improvements for product stakeholders."
+    },
+    {
+      "from": "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+      "to": "Collaborated with product stakeholders and developers in cross-functional teams to refine requirements, validate feasibility and support delivery across desktop and mobile experiences."
+    },
+    {
+      "from": "Produced marketing posters and graphics that supported the company's branding and campaign outreach.",
+      "to": "Produced marketing posters and visual assets that supported the company's branding and campaign outreach."
+    }
+  ],
+  "reorder": [
+    [
+      "Conducted interviews and usability testing with HR administrators, managers and employees, synthesizing findings into actionable UX improvements and interface decisions.",
+      "Collaborated with product stakeholders and developers to refine requirements, validate design feasibility and support implementation across desktop and mobile experiences.",
+      "Designed a Partner Portal from the ground up for Sales and Customer personas, creating dashboards and workflows for leads, partners and customers while iterating designs based on stakeholder feedback.",
+      "Owned the end-to-end UX process across assigned modules, creating user flows, wireframes, interactive prototypes and development-ready high-fidelity interfaces in Figma.",
+      "Designed and shipped responsive web and mobile experiences for core HRMS products including Task Management, Timesheet, Leave and Attendance, translating user and business requirements into intuitive digital workflows.",
+      "Worked within existing product patterns and reusable components to maintain consistency across the HRMS platform while identifying opportunities to improve workflows and interaction patterns."
+    ],
+    [
+      "Conducted user research for a news application and packaged the findings into a documented case study that guided design decisions.",
+      "Delivered the full UX process for an education-sector CRM aimed at schools - research, user flows, wireframes, and high-fidelity prototypes.",
+      "Produced marketing posters and graphics that supported the company's branding and campaign outreach."
+    ]
+  ],
+  "skills": [
+    {"label": "Tools", "items": ["Figma", "Adobe Illustrator", "Adobe Photoshop", "Adobe XD"]},
+    {"label": "Design", "items": ["User Research", "User Interviews", "User Journeys", "User Flows", "Prototyping", "Wireframing", "Usability Testing", "User-Centered Design", "Interaction Design", "Information Architecture", "UI Design"]},
+    {"label": "Research & Analysis", "items": ["Qualitative Research", "Research Synthesis", "Thematic Analysis", "Surveys", "Basic Data Analytics"]}
+  ],
+  "removeSkillsLines": ["Design Systems"],
+  "sectionOrder": ["Profile", "Education", "Projects", "Work Experience", "Technical Skills", "Leadership and Community"],
+  "honesty": "Rewrote the profile and reworded, reordered and re-sectioned base CV content only. Did not claim financial services, fintech, innovation-studio, workshop facilitation, emerging-technology or tools (Miro, FigJam, PowerPoint, Excel) experience that is not in the base CV. No new experience, tools, employers, dates or metrics."
+}
